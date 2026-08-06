@@ -1,16 +1,17 @@
-## Hi there 👋
+### Thomas Davis
 
-<!--
-**trak3r/trak3r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hands-on CTO and technical co-founder. 20+ years building and scaling healthcare SaaS in regulated environments (SOC 2, HIPAA). Still ships production code daily — lately with AI-assisted development to raise velocity and retire long-lived tech debt.
 
-Here are some ideas to get you started:
+**Focus:** Ruby on Rails · AWS · CI/CD · security & compliance · small teams that ship
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my production work lives in private repositories. What’s public here is tooling and libraries extracted from real systems, plus a few side projects.
+
+**Links:** [LinkedIn](https://www.linkedin.com/in/thomasedavis/) · [Resume](https://trak3r.github.io/resume/)
+
+#### Recent public work
+
+- **[yyyymmdd](https://github.com/trak3r/yyyymmdd)** — Integer calendar-day (`YYYYMMDD`) helpers extracted from a production Rails codebase
+- **[capistrano-idempotent](https://github.com/trak3r/capistrano-idempotent)** — Run Capistrano setup steps at most once per host
+- **[capistrano-apt-packages](https://github.com/trak3r/capistrano-apt-packages)** — Idempotent apt package helpers for Capistrano
+- **[capistrano-sync-remote-file](https://github.com/trak3r/capistrano-sync-remote-file)** — Keep local config files in sync on deploy targets
+- **[pmci](https://github.com/trak3r/pmci)** — Lightweight git-based CI for Rails projects
