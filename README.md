@@ -10,8 +10,10 @@ Most of my production work lives in private repositories. What’s public here i
 
 #### Recent public work
 
+- **[binlore](https://github.com/trak3r/binlore)** — Autonomous media→knowledge pipeline: Twitch VOD ingest, local Whisper, LLM lore extraction, and a live Quartz wiki ([demo](https://trak3r.github.io/binlore/))
 - **[yyyymmdd](https://github.com/trak3r/yyyymmdd)** — Integer calendar-day (`YYYYMMDD`) helpers extracted from a production Rails codebase
 - **[capistrano-idempotent](https://github.com/trak3r/capistrano-idempotent)** — Run Capistrano setup steps at most once per host
 - **[capistrano-apt-packages](https://github.com/trak3r/capistrano-apt-packages)** — Idempotent apt package helpers for Capistrano
 - **[capistrano-sync-remote-file](https://github.com/trak3r/capistrano-sync-remote-file)** — Keep local config files in sync on deploy targets
 - **[pmci](https://github.com/trak3r/pmci)** — Lightweight git-based CI for Rails projects
+
